@@ -13,3 +13,6 @@ data/
 *.checkpoint
 *.checkpoint.txt
 *.db
+.coverage
+.coverage.*
+htmlcov/
