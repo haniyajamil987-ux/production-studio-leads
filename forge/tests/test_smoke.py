@@ -7,6 +7,12 @@ import tempfile
 
 def test_forge_imports():
     """Verify all critical modules import."""
+    import forge.cli
+    import forge.config
+    import forge.contacts.finder
+    import forge.db
+    import forge.mcp_server
+    import forge.tools.web_scraper
 
 
 def test_forgedb_sqlite_crud():
