@@ -408,14 +408,17 @@ class _Site:
                         "utf-8", errors="replace"
                     )
                     parser.parse(text.splitlines())
-                elif 400 <= resp.status < 500:
-                    parser.parse([])  # no robots.txt: everything is allowed
+                elif resp.status == 404:
+                    # A genuinely missing robots.txt means the site has published no crawl rules.
+                    parser.parse([])
                 else:
+                    # Fail closed when the site's crawl policy cannot be confirmed.
                     parser.parse(["User-agent: *", "Disallow: /"])
                     self.robots_problem = f"robots.txt answered {resp.status}, so nothing was read"
         except Exception as exc:
             logger.debug("robots.txt for %s not read: %s", self.base, exc)
-            parser.parse([])
+            parser.parse(["User-agent: *", "Disallow: /"])
+            self.robots_problem = "robots.txt could not be fetched, so nothing was read"
         self._robots = parser
 
     def allowed(self, url: str) -> bool:
