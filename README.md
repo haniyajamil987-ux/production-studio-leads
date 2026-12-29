@@ -1,7 +1,7 @@
 # FORGE
 <img width="1600" height="672" alt="forge_logo" src="https://github.com/user-attachments/assets/2faaff1c-1275-49ea-b528-f9baa536f907" />
 
-![CI](https://github.com/Nuclear-Marmalade/dataforge/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/haniyajamil987-ux/production-studio-leads/actions/workflows/ci.yml/badge.svg)
 
 The open-source alternative to Apollo, ZoomInfo, and Clearbit. Enriches business databases using free data sources and local AI.
 
@@ -9,7 +9,7 @@ The open-source alternative to Apollo, ZoomInfo, and Clearbit. Enriches business
 
 
 ```bash
-pip install git+https://github.com/Nuclear-Marmalade/dataforge.git
+pip install git+https://github.com/haniyajamil987-ux/production-studio-leads.git
 
 # enrich a CSV (no config needed)
 forge enrich --file leads.csv --output enriched.csv
@@ -92,7 +92,7 @@ Both use COALESCE writes (only update NULL fields) and checkpoint after every ba
 ## Setup
 
 ```bash
-git clone https://github.com/Nuclear-Marmalade/dataforge.git && cd dataforge
+git clone https://github.com/haniyajamil987-ux/production-studio-leads.git && cd dataforge
 python3 -m venv .venv && source .venv/bin/activate
 pip install --upgrade pip   # the pip bundled with macOS's Python can't do editable installs
 pip install -e .
