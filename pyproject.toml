@@ -52,10 +52,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Nuclear-Marmalade/dataforge"
-Documentation = "https://github.com/Nuclear-Marmalade/dataforge#readme"
-Repository = "https://github.com/Nuclear-Marmalade/dataforge"
-Issues = "https://github.com/Nuclear-Marmalade/dataforge/issues"
+Homepage = "https://github.com/haniyajamil987-ux/production-studio-leads"
+Documentation = "https://github.com/haniyajamil987-ux/production-studio-leads#readme"
+Repository = "https://github.com/haniyajamil987-ux/production-studio-leads"
+Issues = "https://github.com/haniyajamil987-ux/production-studio-leads/issues"
 
 [project.scripts]
 forge = "forge.cli:main"
